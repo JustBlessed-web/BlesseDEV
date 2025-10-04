@@ -1,0 +1,17 @@
+.logo{
+    text-align: center;
+}
+.pris{
+    background-image: url(../air.jpg);
+    background-size: 2100px;
+    margin-top: -100px;
+}
+.services, .products{
+    background-color: grey;
+    margin-top: -21px;
+}
+.button{
+    background-color: white;
+    margin-top: -15px;
+    text-align: end;
+}

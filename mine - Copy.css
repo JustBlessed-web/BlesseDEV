@@ -1,0 +1,30 @@
+body{
+    background-color: rgb(207, 206, 206);
+    cursor: default;
+}
+.button{
+    text-align: end;
+}
+.BLESSED{
+    text-align: center;
+}
+.Book{
+    background-image: url(my-image.jpg);
+    border-style: inset;
+    background-size: 700px;
+}
+.about{
+    text-align: center;
+    background-color: rgb(59, 103, 124);
+    border-style: double;
+}
+.pic{
+    background-color: rgb(54, 54, 54);
+}
+.services{
+    background-color: white;
+}
+.button:hover{
+    cursor: pointer;
+    background-color: rgba(107, 48, 8, 0.301);
+}

@@ -1,0 +1,63 @@
+body{
+    background-color: rgb(73, 73, 83);
+}
+.flex-container{
+    background-color: rgb(54, 53, 53);
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+   justify-items: center;
+    align-items: center;
+    padding: 5px;
+}
+.item{
+margin-right: 6px;
+padding: 3px;
+}
+.item2{
+   background-color: brown;
+   border-radius: 10px;
+   cursor: pointer;
+}
+.item2:hover{
+    background-color: red;
+    cursor: pointer;
+}
+.item3{
+    background-color: aqua;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.item3:hover{
+    transition: 4px;
+    background-color:blue ;
+    cursor: pointer;
+}
+.item4{
+    background-color: black;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.item4:hover{
+    background-color: rgba(240, 248, 255, 0.021);
+    cursor: pointer;
+}
+.item5{
+    background-color: blueviolet;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.item5:hover{
+    color: rgb(255, 255, 255);
+    cursor: pointer;
+}
+.header{
+    background-color: rgb(73, 73, 83);
+     text-align: center;
+     font-size: 100px;
+     font-family: cursive;
+     color: rgb(44, 37, 37);
+     font-weight: 900;
+     
+}
